@@ -8,18 +8,15 @@
  * ------------------------------------------------------------
  */
 {
-  "sections": {
-    "main": {
-      "type": "header",
-      "settings": {}
+    "sections": {
+        "main": {
+            "type": "header",
+            "settings": {}
+        },
+        "hero-banner": {
+            "type": "hero-banner",
+            "settings": {}
+        }
     },
-    "hero-banner": {
-      "type": "hero-banner",
-      "settings": {}
-    }
-  },
-  "order": [
-    "main",
-    "hero-banner"
-  ]
+    "order": ["hero-banner", "main"]
 }

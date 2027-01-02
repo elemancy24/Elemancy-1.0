@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elemancy 1.0</title>
+    <title>{{ page_title }}</title>
     {{ content_for_header }}
 </head>
 <body>
     <header>
-        <h1>Elemancy 1.0  live now</h1>
+        {% sections "header-group" %}
     </header>
 
     <main>
@@ -16,7 +16,7 @@
     </main>
 
     <footer>
-        <p>&copy; 2027 Elemancy 1.0. All rights reserved.</p>
+        {% sections "footer-group" %}
     </footer>   
 </body>
 </html>
